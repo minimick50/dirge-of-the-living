@@ -1,0 +1,6 @@
+#!/bin/bash
+# gdbg NAME SECS args... : one headless test with the engine's own debugger attached. It stops at any call on something
+# already freed and says where; without the debugger such a call can pass unnoticed.
+S=${DIRGE_TMP:-/tmp/dirge}; n=$1; t=$2; shift 2; D=$S/dbg_$n; rm -rf "$D"; mkdir -p "$D"; cd "${DIRGE:-$HOME/necromancer}/game"
+(yes c 2>/dev/null | head -n 200) | XDG_DATA_HOME=$D timeout $((t+25)) godot -d --headless --fixed-fps 30 --path . main.tscn -- secs=$t "$@" > "$D.txt" 2>&1
+echo "$n ($?): $(grep -aoE 'END [A-Za-z]*: step [0-9]*|MONKEY.*survived|RESULT.*' "$D.txt" | head -1)"; grep -aE "Debugger Break|\\*Frame [0-2]|ERROR" "$D.txt" | grep -v "still in use" | awk '!s[$0]++' | head -12 | cut -c1-220

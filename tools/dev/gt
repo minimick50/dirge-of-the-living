@@ -1,0 +1,4 @@
+#!/bin/bash
+# gt NAME TIMEOUT args... : one headless test in its own save folder
+n=$1; t=$2; shift 2; export XDG_DATA_HOME=${DIRGE_TMP:-/tmp/dirge}/ud_$n; mkdir -p $XDG_DATA_HOME; cd ${DIRGE:-$HOME/necromancer}/game
+timeout $t godot --headless --fixed-fps 30 --path . main.tscn -- "$@" 2>&1 | grep -vE '^$|Godot Engine|leaked|still in use|resource.cpp|object.cpp|rid_owner|servers/|^building|ObjectDB|cleanup' | cut -c1-260 | awk '!s[$0]++'

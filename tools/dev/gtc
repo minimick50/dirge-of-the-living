@@ -1,0 +1,4 @@
+#!/bin/bash
+# gtc NAME TIMEOUT args : one headless test on the trimmed engine and packaged data, in its own save folder
+n=$1; t=$2; shift 2; S=${DIRGE_TMP:-/tmp/dirge}; export XDG_DATA_HOME=$S/uc_$n; mkdir -p $XDG_DATA_HOME; cd $S/tp
+timeout $t ./dirge --headless --fixed-fps 30 -- "$@" 2>&1 | grep -vE '^$|Godot Engine|leaked|still in use|resource.cpp|object.cpp|rid_owner|servers/|^building|ObjectDB|cleanup' | cut -c1-260 | awk '!s[$0]++'

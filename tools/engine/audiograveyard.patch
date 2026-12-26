@@ -1,0 +1,16 @@
+--- a/servers/audio/audio_server.cpp
++++ b/servers/audio/audio_server.cpp
+@@ -1457,6 +1457,13 @@
+ 	update_callback_list.maybe_cleanup();
+ 	listener_changed_callback_list.maybe_cleanup();
+ 	playback_list.maybe_cleanup();
++	// The mix thread may still be copying from these. Two frames is no protection when frames are short, so wait by the clock.
++	static uint64_t last_burial = 0;
++	const uint64_t now = OS::get_singleton()->get_ticks_msec();
++	if (now - last_burial < 250) {
++		return;
++	}
++	last_burial = now;
+ 	for (AudioStreamPlaybackBusDetails *bus_details : bus_details_graveyard_frame_old) {
+ 		bus_details_graveyard_frame_old.erase(bus_details, [](AudioStreamPlaybackBusDetails *d) { delete d; });
+ 	}

@@ -1,0 +1,7 @@
+#!/bin/bash
+# gsee WxH args... : capture frames of the real game on the software GPU
+R=$1; shift; L=$(mktemp); SECS=${GT:-58}
+setsid xvfb-run -a -s "-screen 0 1920x1080x24" godot --path ${DIRGE:-$HOME/necromancer}/game --rendering-driver vulkan --audio-driver Dummy --fixed-fps ${FPS:-20} --resolution $R main.tscn -- test=shots "$@" >$L 2>&1 &
+P=$!; T=0
+while kill -0 $P 2>/dev/null; do sleep 0.4; T=$((T+4)); if grep -qE "Parse Error|SHADER ERROR|Compile Error" $L || [ $T -ge $((SECS*10)) ]; then [ $T -ge $((SECS*10)) ] && echo "TIMEOUT ${SECS}s"; sleep .5; kill -- -$P 2>/dev/null; break; fi; done
+wait $P 2>/dev/null; grep -vE '^\s*$|Godot Engine|Vulkan|OpenGL|XInput|dbus|libdecor|core dumped|leaked|still in use|resource.cpp|Killed|Terminated' $L | grep -vE '^\s+at: (push_|_err)' | head -n ${GL:-14}; rm -f $L

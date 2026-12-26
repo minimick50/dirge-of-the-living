@@ -1,0 +1,4 @@
+#!/bin/bash
+# rescan classes, then parse every script; root causes first, knock-on errors after
+cd ${DIRGE:-$HOME/necromancer}/game; timeout 40 godot --headless --import --path . >/dev/null 2>&1
+timeout 40 godot --headless --path . res://tests/check.tscn 2>&1 | grep -E 'ERROR|WARN|GDScript::reload|OK' | grep -v 'Failed to load script' | awk '/ERROR/{e=$0;next} /reload/{print e " @ " $NF; next} {print}' | sort -u | awk '/Cannot infer|Could not (parse|resolve)|not declared/{b=b $0 "\n"; next} {print} END{printf "%s", b}' | head -n ${1:-30}

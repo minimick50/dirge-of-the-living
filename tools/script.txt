@@ -1,0 +1,1071 @@
+# id|speaker|text      (speaker suffix + = undead voice)
+p1|Mother|There was a night, once, that lasted forty years.
+p2|Mother|I made it. And you, my last and dearest student, you kept its dead walking.
+p3|Herald|Morrow, servant of the Pale Mother. You emptied our graves. You sent our own fathers to our doors. The dawn has come. You will not see it.
+p4|Morrow|Then I will wait.
+p5|Mother|So they burned you. They buried what was left among the beggars, in a field with no names. And then they did an unforgivable thing. They were happy.
+p6|Mother|A hundred years. They baked bread. They married. They forgot to be afraid of the dark.
+p7|Mother|I have been so very patient. Rise, little corpse.
+g1|Tobias|Who's there? Hello? Oh, sweet dawn. There's someone alive down there!
+g2|Tobias|Easy. Easy now, friend, I have you. You're cold as clay.
+g3|Tobias|Some fool has buried you living. It's all right. My cottage is warm. My boy's old bed is yours, long as you need it.
+g4|Morrow|You are kind.
+g5|Tobias|Well. It costs nothing, does it?
+g6|Morrow|It costs everything.
+g7|Mother|Good. Now call him back. He is yours. They are all yours.
+g8|Morrow|Rise.
+g9|Tobias+|Yes. My shovel. There is so much digging to do.
+t1|Mother|There are others in the yard, with lanterns. Kill them. Then do to them what you did to him.
+t2|Mother|Do you feel it? Every death makes you more. This is why they burned you.
+t3|Mother|Dunmere sleeps at the end of this road. Go and wake it.
+d1|Woman|The dead! The dead are walking! Ring the bell!
+d2|Hale|Hold the road! For Dunmere! For the dawn!
+d3|Morrow|Listen. No bells. No dogs. This is what peace sounds like.
+d4|Mother|One village. Their captain has gone back to his keep by the water. He still believes this is a battle.
+h1|Hale|I buried my wife in that field you crawled out of. Did you walk her up here too?
+h2|Morrow|Which one was she?
+h3|Hale|Shields down, lads. Get to the boats. Warn Harrowfield. This one is mine.
+hale_1|Hale|You don't get one more of them! Not one!
+hale_2|Hale|On your feet, Roderic. On your feet!
+h4|Hale|The boats. Did the boats get away?
+h5|Morrow|Yes. It will make no difference.
+h6|Morrow|Rise, Captain. You have a new watch to keep.
+h7|Hale+|I stand ready.
+h8|Mother|The Dawnsworn tied their wards to their own heartbeats. His has stopped. The pass to Harrowfield will open, when you are strong enough to push.
+w1|Morrow|Break.
+w2|Mother|There. Can you smell it? Bread.
+w3|Mother|Too weak. Go back, and kill something.
+c1|Cassian|Leave the carts! Carry anyone who can't walk, and leave the rest. Go! Go!
+c2|Elowen|Cassian. They need you at Dawnhold. I'll hold the chapel until everyone is through the pass.
+c3|Cassian|Elowen, it has Hale. I saw him. He was walking.
+c4|Elowen|Then someone should be here to bless him.
+c5|Mother|The boy in white is the last of their line. Let him run. Hope keeps fresher when it moves.
+m1|Morrow|Burn it. Let them be hungry before they are mine.
+e1|Elowen|I know what you are. I've read every page they kept about you. None of them said you looked tired.
+e2|Morrow|Step aside, little saint.
+e3|Elowen|I have sat with four hundred people while they died. I told every one of them it would be quiet, after. You will not make a liar of me.
+elowen_1|Elowen|Get up! All of you, get up! Not for it. For each other!
+elowen_2|Elowen|I'm not afraid. I'm not afraid. I'm not.
+e4|Elowen|It isn't dark. Why did I think it would be dark?
+e5|Morrow|It will be. Rise.
+e6|Elowen+|I can hear them all. They are so loud.
+e7|Mother|Four hundred souls, and she promised them silence. What a choir they will make.
+b1|Bram|That's far enough, grave-rat! This forest has teeth!
+b2|Mother|He hunts for the love of it. You will like him. He has your patience.
+b3|Bram|Been tracking you nine days. Know what I noticed? You never made a fire. Never once sat down. There's nothing in you left to be tired.
+b4|Morrow|And yet you built your lodge with only one door.
+b5|Bram|Aye. So nothing gets out.
+bram_1|Bram|Dogs! To me!
+bram_2|Bram|Ha! There's the heart of you! Come on, then!
+b6|Bram|Good hunt, that. Look after the dogs.
+b7|Morrow|You will do it yourself. Rise.
+b8|Bram+|The scent is everywhere. Everything is so warm.
+to1|Tobias+|Master. I found this at the lodge. A letter. The words swim. But the hand that wrote it. I know the hand.
+to2|Morrow|Whose is it?
+to3|Tobias+|I had a boy. Did I have a boy? He went to be a knight. I gave him my good boots.
+to4|Mother|Do not let it remember. It digs better when it is empty.
+f1|Ysolde|Attention, colleagues. The subject has breached the northern pass. It is, I regret to say, every bit as clever as the literature suggests.
+f2|Ysolde|We have three lenses, and one mountain. That has always been enough.
+y1|Ysolde|I have one question. Academic curiosity, you understand. When you raise them, are they still in there?
+y2|Morrow|Yes.
+y3|Ysolde|Ah. I had hoped you would lie.
+y4|Ysolde|Then let us both be thorough.
+ysolde_1|Ysolde|Fascinating. Painful, but fascinating.
+ysolde_2|Ysolde|I taught Cassian his letters, you know. He will be so cross with me for dying.
+y5|Ysolde|The lens. Keep it turning. Somebody, please. Keep it turning.
+y6|Morrow|Rise, Magister. Class is dismissed.
+y7|Ysolde+|How strange. I know the answer now. I wish that I did not.
+k1|Cassian|You can see their faces. I know. I see them too. Hale. Elowen. Bram. Ysolde. Those are not our friends. That is what was stolen from our friends.
+k2|Cassian|There is no one left to send for. No one is coming. There is us, and there is the sun, and it has never once failed to rise.
+k4|Morrow|Beautiful. I will have him say it again, afterwards.
+s1|Morrow|Open it.
+z1|Cassian|I was going to ask you why. The whole road here, I practised it. Why.
+z2|Morrow|And?
+z3|Cassian|And I don't think you know.
+z4|Cassian|Father?
+z5|Tobias+|You've got tall. Where are your boots, lad? It's cold.
+z6|Cassian|What have you done? What have you done!
+cassian_1|Cassian|Light of the first morning, stay with me!
+cassian_2|Cassian|For Hale! For Elowen! For every name you never asked!
+z7|Cassian|It's all right, Father. Look. The sun's coming up.
+z8|Morrow|No. It is not.
+z9|Morrow|Rise, Cassian. Stand beside him. You wanted to go home.
+z10|Cassian+|Father.
+z11|Tobias+|There's my boy.
+x1|Mother|There it is. The first light they ever lit. Put it out, my darling, and give me your crown, and the night will never end again.
+x2|Morrow|And what am I, in this night of yours?
+x3|Mother|Loved. As a hand is loved. As a knife is.
+a1|Mother|Good child.
+a2|Mother|And so the sun went down on Dawnhold, and there was no one left who would think to wait for it.
+a3|Mother|The dead keep the fields. The dead ring the bells. No one is hungry. No one is afraid. No one is.
+a4|Morrow|It is very quiet.
+n1|Morrow|I learned to kneel in the ground. I am finished with it.
+n2|Mother|You are a grave that I dug! You do not get to be hungry!
+mother_1|Mother|Who do you think taught you that word? Rise?
+mother_2|Mother|You will be alone! Do you understand? For ever!
+n3|Mother|Then who will remember you?
+n4|Morrow|They will. I shall see to it. Rise.
+n5|Tobias+|So the new god of the dead sat down on a throne made of everyone. And for the first time in a hundred years, there was nobody left to hate.
+n6|Tobias+|I keep the grounds. My boy helps me. It's good work. We don't tire.
+n7|Morrow|Again, Cassian. Tell me about the sun.
+n8|Cassian+|It has never once failed to rise.
+r1|Tobias+|That's Nell's ring. My Nell. She laughed like a hen. I had forgotten the hen.
+r2|Tobias+|I carved that. For a small hand. He used to fight the geese with it. The geese won.
+r3|Tobias+|Dear Da. They have made me carry the flag. It is heavier than it looks. Da. He called me Da.
+r4|Tobias+|They gave him this for holding a bridge. He sent it home. Said I had earned it more than him.
+r5|Tobias+|That's his face. That's my Cassian. Master, please. Don't make me dig for him.
+r6|Morrow|You remember all of it now?
+r7|Tobias+|All of it.
+r8|Morrow|Good. Then it will hurt him more.
+q1|Mother|That was my Titan. Forty years he walked. They hold his skull, his spine and his heart, and guard them still. Bring me the pieces.
+q2|Morrow|Stand up, old mountain. They have built such tall walls.
+dm0|Mother|Not yet. I am not finished with you.
+dm1|Mother|Again. Get up again.
+dm2|Mother|Dying is only a habit. Break it.
+rise0|Morrow|Rise.
+rise1|Morrow|Get up.
+rise2|Morrow|You are not finished.
+rise3|Morrow|Again.
+rise4|Morrow|Sleep is for the living.
+rise5|Morrow|You are mine now.
+full0|Morrow|More. There are always more.
+bark_m0|Man0|It's here! It's here!
+bark_m1|Man1|Don't let it touch the bodies!
+bark_m2|Man2|For the dawn!
+bark_m3|Man3|Stay behind me!
+bark_m4|Man4|That was Edric! That was Edric, he's dead!
+bark_m5|Man5|Burn the fallen! Burn them before it comes!
+bark_m6|Man6|Mother, forgive me.
+bark_m7|Man1|Run! Warn the others!
+bark_f0|Fem0|Get away from them!
+bark_f1|Fem1|You can't have them!
+bark_f2|Fem0|Dawn keep us. Dawn keep us.
+bark_f3|Fem1|He was my husband, you monster!
+# the restless: a, m, b, then y + r (let them rest) or n + x (bind them)
+rl0a|Agnes~|He said he'd meet me here. I came early. I've been early for thirty years.
+rl0m|Morrow|He is not coming.
+rl0b|Agnes~|No. I know. But it would be rude to leave.
+rl0y|Morrow|You have waited long enough. Go.
+rl0r|Agnes~|Oh. There he is. Look at him, he's running.
+rl0n|Morrow|Then wait for me, instead.
+rl0x|Agnes~|But I'm waiting for someone. I'm waiting for...
+rl1a|Perrin~|Is it morning? I've the ovens to light. Whatever else happens, they'll want bread.
+rl1m|Morrow|There is no one left to eat it.
+rl1b|Perrin~|Then I'll leave the door on the latch. In case.
+rl1y|Morrow|The bread is done. Rest now.
+rl1r|Perrin~|Can you smell that? That's done, that is. That's just right.
+rl1n|Morrow|Light my fires, instead.
+rl1x|Perrin~|But it'll burn. If I'm not there, it'll all burn.
+rl2a|Corin~|Mind your feet. I laid a trap here, and I forgot where. Then I found it.
+rl2m|Morrow|How long have you been standing there?
+rl2b|Corin~|Since autumn. I thought, somebody will come along, and I can warn them. You're the first.
+rl2y|Morrow|I am warned. You can go home.
+rl2r|Corin~|That's it, then. Somebody's been warned. I can go home.
+rl2n|Morrow|Then stand guard for me.
+rl2x|Corin~|You could have walked on. You could have just walked on.
+rl3a|Sabine~|I finished the proof. I ran out to tell someone, and it was snowing, and nobody was awake.
+rl3m|Morrow|What did it prove?
+rl3b|Sabine~|That the light will last. I was very careful. I checked it twice.
+rl3y|Morrow|I will tell them you were right.
+rl3r|Sabine~|Just say, Sabine was right. They'll know. Thank you.
+rl3n|Morrow|Check it again. For me.
+rl3x|Sabine~|There's a mistake. There's a mistake. Let me find it, let me...
+rl4a|Hugh~|I lit your pyre, you know. Third torch from the left. I had free ale on it until the day I died.
+rl4m|Morrow|I remember the torch.
+rl4b|Hugh~|Was it quick? I always told people it was quick.
+rl4y|Morrow|It was quick.
+rl4r|Hugh~|Good. That's good. You needn't have lied. But thank you.
+rl4n|Morrow|It was not. Now, carry one for me.
+rl4x|Hugh~|I used to dream you'd come back. I used to wake up laughing.
+rl5a|Tam~|They said, wait here, Tam. We'll come back for you. Are they coming?
+rl5m|Morrow|The war ended a hundred years ago.
+rl5b|Tam~|Oh. Did we win?
+rl5y|Morrow|You won. Go home, Tam.
+rl5r|Tam~|We won. Did you hear that? We won. I'd like to go home now, please.
+rl5n|Morrow|No. Stand up, soldier.
+rl5x|Tam~|But I was told to wait. I was told to wait here.
+rlm0|Mother|That one was ours, my darling. Do not be careless with the harvest.
+rlm1|Mother|Good. Nothing wasted.
+rlm2|Mother|Six of them, and you let every one go. Who taught you that? It was not me.
+# champions, told by the Pale Mother
+ch0|Mother|She held the Toll Bridge alone for one night, with a torch and a bread knife, so that forty people could sleep.
+ch1|Mother|He has never once left a post. He was told to guard this chapel eleven years ago. Nobody told him to stop.
+ch2|Mother|He walks the lakeside every evening and forgives someone. Tonight he has decided it is you.
+ch3|Mother|Three years running he has put an arrow through a thrown apple. His mother keeps the apples.
+ch4|Mother|Fourteen winters old. The hunters stopped bringing him. He comes anyway.
+ch5|Mother|The better shot, by both their accounts. He only ever missed on purpose.
+ch6|Mother|She has kept the Lens of Noon turning for nineteen days without rest. She is quite certain she is winning.
+ch7|Mother|He took a vow of silence at nine. He will break it for you.
+ch8|Mother|Undefeated in sixty-one duels. She sends flowers to every one of them.
+ch9|Mother|Every night of his life he has lit nine hundred lamps. He thinks of you as a sort of weather.
+ch10|Mother|Every other patrol leaves this place before dark. He went back for the flag. He is still there. So is the flag.
+ch11|Mother|His wife stood this watch before him, and did not come home. He asked for her post. He has kept it nine years.
+# lieutenants on the road
+lt_hale0|Hale+|I remember every one of their names. Do you want to hear them?
+lt_hale1|Hale+|My men are in here somewhere, in your ranks. I can feel them not looking at me.
+lt_hale2|Hale+|I swore an oath on those walls. It's still in my mouth. I can't seem to swallow it.
+lt_elowen0|Elowen+|They're not quiet. You never said. You should have said.
+lt_elowen1|Elowen+|Somebody is bleeding, nearby. I keep reaching for bandages.
+lt_elowen2|Elowen+|If I pray now, who hears it? No. Don't answer.
+lt_bram0|Bram+|Rain's coming. Can't smell it any more. I just know.
+lt_bram1|Bram+|A century dead, and you still walk too loud.
+lt_bram2|Bram+|My brother's out in these woods. Let me go round him. Let me just go round.
+lt_ysolde0|Ysolde+|For the record, I was wrong. There is somebody in the coat.
+lt_ysolde1|Ysolde+|Your posture is appalling. So is mine, now. How interesting.
+lt_ysolde2|Ysolde+|I have solved eleven problems since I died. There is nobody to tell.
+lt_cassian0|Cassian+|The sword is heavier now. No. I'm the one that's heavier.
+lt_cassian1|Cassian+|My father dug graves for people he never met. He'd say a few words, even so. Would you?
+lt_cassian2|Cassian+|They were all so brave. I keep thinking, somebody should write that down.
+lt_tobias0|Tobias+|Mind the soft earth, Master. That's one of mine.
+lt_tobias1|Tobias+|All those years digging. Never once thought about the view from inside.
+lt_tobias2|Tobias+|My boy is tall. Did I tell you? Taller than me.
+# the necropolis, sieges, contracts, paths
+nb_first|Mother|There. Put something down, and see if it roots. I always wanted you to have a garden.
+nb_well|Mother|Listen to it. Every drop is somebody saying please.
+nb_pit|Mother|Leave the lid off. They like to see the sky.
+nb_forge|Mother|Hotter. You were burned once, my darling. You are allowed to enjoy this.
+nb_library|Mother|Write it all down. Someone ought to know what we did, and there will be nobody left to ask.
+nb_hall|Mother|Set them up straight. They were brave, and it costs us nothing to say so.
+nb_wall|Mother|A wall. How living of you.
+sg_start|Mother|They have come with torches, to your own front door. Do be a good host.
+sg_5|Mother|Still they come. I do not think they know how to do anything else.
+sg_10|Mother|Ten times. They will sing about this, the ones who are too young to be here.
+sg_lost|Mother|Let it burn. We have been buried before.
+jb_first|Mother|A list. How tidy. Bring me the names, as you cross them off.
+pt_bone|Mother|Bone, then. It never lies, and it never leaves.
+pt_grave|Mother|Ah. You would rather be many. So was I, once.
+pt_soul|Mother|The soul. The only part of them that was ever worth stealing.
+ng_1|Mother|Shall we do it all again? They have forgotten you already. They are baking.
+# the six who came before
+s0a|Edda|Who's there? Is it morning? Nobody told me it was morning.
+s0m|Morrow|It is not. Nobody will.
+s0b|Edda|I had a boy. The river took him, and I asked for him back, and something in the dark said yes. He sat at my table for eleven days. They buried me with the spoon still in my hand.
+s0q|Edda|She was so kind, at first. She will be kind to you as well. That is how you will know.
+s0y|Morrow|There is still a little of you left. I could use it.
+s0r|Edda|Oh. Oh, that is colder than the river was.
+s0n|Morrow|Tell me how she finished you.
+s0x|Edda|She didn't, my love. She only stopped holding me up. It is all she ever has to do.
+s1a|Aumery|If you have come to be fed, the bread is on the long table. If you have come for me, mind the step.
+s1m|Morrow|You fed the living. With the dead.
+s1b|Aumery|It was the fourth year without rain. Nine hundred in the churchyard, and nobody left who could lift a plough. So I asked the nine hundred. They were glad to. They sang. We had wheat to the shoulder.
+s1q|Aumery|The village ate, and then the village remembered where the wheat had come from. I do not blame them. I would have liked a word with her about it, though.
+s1y|Morrow|One more harvest, brother.
+s1r|Aumery|Ah. Well. Nothing should go to waste.
+s1n|Morrow|What did she want for it?
+s1x|Aumery|She lets you love one thing. Then she waits, and one day she asks you for it.
+s2a|Wulfric|Down, girls. Down. It's not him. It never is.
+s2m|Morrow|There are no dogs here, old man.
+s2b|Wulfric|There were. I lost six to the winter, and I called them, and they came. Then the fever had my lads. So I called them too. They came. They just never once looked at me after.
+s2q|Wulfric|You think you're her huntsman. You're not. You are what she keeps on the chain.
+s2y|Morrow|Then I will have your teeth.
+s2r|Wulfric|Take them. They never did me any good.
+s2n|Morrow|What happens when the hound gets old?
+s2x|Wulfric|Same as ever happens. She gets a new hound. You'll hear it, some night, behind you.
+s3a|Ilvane|Do sit. You are the seventh. I had you down for the spring, but my sums were always hopeful.
+s3m|Morrow|You counted us.
+s3b|Ilvane|I taught at the college. Eleven students under one roof when the snow came down. I got them all up again by supper. They passed their examinations. Nobody noticed until the summer.
+s3q|Ilvane|I spent forty years looking for her name. She hasn't one. I found that the most frightening thing in the whole library.
+s3y|Morrow|Then the library is closed.
+s3r|Ilvane|How rude. How very, very interesting.
+s3n|Morrow|What use is a thing with no name?
+s3x|Ilvane|A thing with no name can be given one. Think about that, when she next calls you hers.
+s4a|Odran|Kneel, if you like. They all used to. I never knew where to look.
+s4m|Morrow|You are the saint. The one in the windows.
+s4b|Odran|Thirty-one miracles. A drowned girl. A miller. A whole wedding party. I laid my hands on them and they sat up, and the bells rang, and I knew exactly what I had done. So did the bishop. He built a cathedral on it.
+s4q|Odran|Their light, their holy light. Ask them who lit it. Ask them what I was.
+s4y|Morrow|Thirty-two.
+s4r|Odran|Thank you. I have been so tired of being good.
+s4n|Morrow|Where did you learn it?
+s4x|Odran|She was one of us. The first of us. I found her grave, you know, in the end. There is nobody in it.
+s5a|Isolt|Password.
+s5m|Morrow|Everyone who knew it is dead.
+s5b|Isolt|Then you'll do. We held this pass three days against that thing on the mountain. By the second, I was the only one breathing. I gave the order anyway. Forty of them stood back up. Every town behind us lived.
+s5q|Isolt|They put me down here with full honours. They cried. Good people. Remember that, when you're killing them.
+s5y|Morrow|You are relieved, captain.
+s5r|Isolt|About time.
+s5n|Morrow|Did she thank you?
+s5x|Isolt|She can't do it herself, did you know that? Raise so much as a rat. She never could. She needs hands. She needs yours.
+sx_first|Mother|You do not need to go down there. There is nobody down there but the ones who disappointed me.
+sx_drink|Mother|Good. Waste nothing.
+sx_hear|Mother|You were a long time below. What did they say about me?
+sv1|Morrow|A seventh. And nobody in it.
+sv2|Mother|Not yet. I do like to be ready. Did the others tell you stories, my darling?
+sv3|Morrow|They told me you cannot raise the dead. That you never could.
+sv4|Mother|No. That was always you. Each of you. I only ever asked.
+sv5|Morrow|Then you will learn to ask nicely.
+sv6|Mother|There he is. There is the one I was waiting for.
+ls_first|Mother|It goes down. I have never found the bottom. I should like you to look.
+ls_5|Mother|Somebody came all the way down here with a lamp and a chisel, to keep you out. Imagine being that afraid.
+ls_10|Mother|They are praying, up there. They can feel you getting further away, and they think that it is good news.
+ls_15|Mother|Listen. That is not water.
+vg_vigilant|Vigilant|We drew lots to come down here. I won.
+vg_abbess|Abbess|Put your brushes down, sisters. It is awake. We have practised for this.
+vg_lampwright|Lampwright|Nineteen lamps, and you have put out eighteen. I can count, you know.
+vg_kennel|Kennelmaster|Easy, girls. Easy. It's only the one.
+gr1|Mother|That one killed you. They have given them a medal for it. Go and see it.
+gr2|Mother|They have stopped sleeping. They keep asking the others whether you stayed down.
+cl1|Mother|Her name was Clover. She pulled the cart that took you to the stake. Be gentle. She did not know.
+# the seven shores
+wr1|Mother|They heard that you had risen, so they opened the sluices. They drowned their own village. So that you would find nobody in it.
+wr2|Morrow|They moved the living first. They forgot to ask the churchyard.
+wr3|Mother|Ring it, child. Twelve generations, lying in the cold, waiting to be told that it is Sunday.
+wr4|Mother|Look at them. Not one of them is late.
+fa1|Nan|No. Not them. You.
+fa2|Nan|This is a fair, and a fair has rules. One in the ring, one across from them, and nobody brings their friends.
+fa3|Morrow|You know what I am.
+fa4|Nan|I know what you are in a crowd. Eleven years I've stood here, and nobody has put me down. Let them see you try it on your own.
+fb1|Nan|The little ones. Did they get away?
+fb2|Morrow|They are at the top of the hill. They are watching.
+fb3|Nan|Then don't you dare make it look easy.
+fb4|Mother|Listen to that. Nobody is cheering. They always cheered for her.
+sw1|Mother|Seven people hang here for necromancy. Not one of them could have raised a loaf.
+sw2|Morrow|They did this because of me.
+sw3|Mother|No, child. They did it because they were frightened. You were only the reason they gave.
+rv1|Crane|Leave them be. Those are the Crown's. They were tried, and they were sentenced.
+rv2|Morrow|For what?
+rv3|Crane|For being you. One of them had to be.
+rv4|Mother|Eight, then. It looks more finished.
+rv5|Crane+|I was so sure.
+ha1|Voss|That's far enough. This is a ship. You ask, before you come aboard.
+ha2|Morrow|It has not been a ship for three winters, Captain. It is a house with a mast.
+ha3|Voss|The ice goes out in spring. It always has. And when it does, there are two hundred people on this shore who can be on the water by noon. And you, so I've heard, can't swim.
+ha4|Voss|Dogs up! Harpoons! Nobody sets foot on my deck!
+hb1|Voss|Is that... is that water I can hear?
+hb2|Morrow|It is spring, Captain.
+hb3|Voss|Good. Good. Get them aboard.
+hb4|Mother|She will want to know where you wish to go. She always asked.
+hb5|Voss+|Where to?
+sa1|Voss+|Aye.
+sa2|Voss+|Mind the rail.
+sa3|Voss+|Nobody lands there. Nobody living. Aye, then.
+kg1|Queen|You will forgive me if I do not get up. I come here every evening, and I read them the day's business. My father always liked to be told things.
+kg2|Morrow|You are not afraid.
+kg3|Queen|I am extremely afraid. I have also been the Queen for forty years, and one learns to do both. You have come for one of them, I suppose. Then you had better know what you are getting.
+kg4|Queen|Aldric, who built the walls. Osric, who opened the granaries, and was called a fool for it. And Hild, who won. One of them will serve you. The other two will never forgive them.
+kg5|Queen|Take this as well. It is heavier than it looks. I have had it on since I was nine.
+kg6|Morrow|And you?
+kg7|Queen|I have not finished reading.
+en1|Mother|They built her to kill the Titan. They called her Old Mercy. Nobody could ever tell me if it was a joke.
+en2|Morrow|Which way does she throw?
+en3|Mother|Whichever way she is pointed, child. It is what I like about her.
+en4|Mother|There. They heard it coming for nine whole seconds. Imagine.
+lm0|Mother|I do not like that place. I cannot see it. Come away.
+lm1|Wren|Mind the step. It's loose. I have been meaning to do it for two hundred years.
+lm2|Morrow|You are dead.
+lm3|Wren|Oh, yes. Longest. I'm Wren. I think you met my mother.
+lm4|Morrow|Edda Rook's boy. The first of all of them.
+lm5|Wren|She asked for me back, and something said yes. I was nine. I kept growing, which surprised everybody. And then one day I stopped, and everybody else kept going.
+lm6|Wren|The thing that said yes can't see past a light. I noticed when I was ten. So I built a big one. It's all I do, really. I trim the wick, and I stay up.
+lm7|Morrow|Every land on this lake is dark now.
+lm8|Wren|I know. I watched them go out. I kept count. And I thought, well, as long as there's one.
+lms|Wren|Is that... that's my spoon. She kept it?
+lo1|Wren|Oh. All right. Could you do it? Only I have never seen it dark. I should like to see the stars.
+lo2|Wren|There are so many.
+lo3|Mother|At last. Do you know how long that has been in my eyes?
+ll1|Morrow|Leave it burning.
+ll2|Wren|Really? Why?
+ll3|Morrow|Because I want there to be one thing I did not do.
+ll4|Wren|Then take the spare. It's only small. It works on her, though.
+# what it looks like from outside
+mg1|Mother|There. You are beginning to look like yourself.
+mg2|Mother|They will have to redraw the posters.
+mg3|Mother|If I met you on the road, child, I should think that you were one of mine.
+# night raids
+rd_first|Mother|They have gone back, child. They have put the roofs on again. There is bunting. I thought that you should know.
+rd_start|Mother|Nobody leaves a candle in every window for no reason. Go and see who they are waiting for.
+rd_win|Mother|There. Look how far away you can see it from.
+rd_relief|Mother|Horses, on the road. They have sent somebody brave. They must be running low.
+# the living notice
+cw1|Tamsin|Evening. Candlewick, Nock and Bray. We find things that are lost, and we put them back where they belong. You belong about six feet down.
+cw2|Morrow|I have been there. It did not suit me.
+cw3|Nock|It is nothing personal, you understand. It is nine hundred crowns.
+cw4|Bray|Between the three of us. So that's three hundred. And I've a horse to feed.
+cw5|Tamsin|Right! That'll do for today! Same again on Thursday?
+cw6|Tamsin|It's gone up to four thousand. I thought you'd like to know that you're doing well.
+cw7|Bray|My leg! Not that one, that's my good one!
+cw8|Tamsin|They've stopped offering money. There is nobody left to pay it. We talked it over, and we thought we'd come anyway.
+cw9|Morrow|Why?
+cw10|Nock|Well. Somebody ought to.
+cw11|Mother|They could have gone anywhere. How strange they are.
+nt1|Mother|They have started to draw you, child. They have the horns wrong.
+nt2|Mother|There is a price on you now. I find that I am rather proud.
+nt3|Mother|They do not say your name any more. They say, the weather.
+nt4|Mother|You let them walk past you. All of them. Are you quite well?
+# the ones who stayed
+st0a|Abel|Who's that? You'll be the new lad. They said they would send somebody. Take the far side of the path, and mind the puddle.
+st0b|Morrow|You cannot see me.
+st0c|Abel|Not since I was forty. It's no matter, it's dark out here anyway. Come along, we're late.
+st0d|Abel|Evening, Nell. Evening, Old Marsh. You say good evening to every one of them. It's only manners.
+st0e|Abel|That gate squeaks. He never would oil it. He said, that way Abel knows where he is.
+st0f|Abel|You don't breathe much, do you? That's all right. My brother was a quiet one.
+st0g|Abel|Where've you got to, lad? I'll wait.
+st0h|Abel|Well. That's the round.
+st0i|Abel|Forty years I've walked it. I know every step that was ever taken here. I heard yours come up from underneath.
+st0j|Abel|You walked it nicely, though. You never hurried me.
+st0y|Morrow|Good night, Abel.
+st0z|Abel|Good night, lad. Same time tomorrow.
+st0n|Morrow|There is another round to walk. Rise.
+st0x|Abel+|Evening, all.
+st1a|Posy|Are you a scarecrow?
+st1b|Morrow|Something like it.
+st1c|Posy|You can be it, then. There's three of us hiding. You have to count to twenty, and you can't look.
+st1d|Kid0|Aw! It was my foot, wasn't it. It's always my foot.
+st1e|Kid1|You're good at this. Do you do it a lot?
+st1f|Kid2|You took ages! I counted all the way to forty, and that's all the numbers I've got.
+st1g|Posy|You're the best one at finding. Da never finds us. He looks right at us, and he says, oh no, where can they be.
+st1h|Posy|We've got to go over the hill tonight, because of the monster. Will you be all right by yourself?
+st1y|Morrow|I will count to a hundred. Go on.
+st1z|Posy|A hundred! That's loads. Bye, scarecrow!
+st1n|Morrow|I know where everyone hides.
+st1x|Posy|Oh. It's you.
+st2a|Wenna|Nine days I walked behind you. I thought, now you can walk behind me.
+st2b|Wenna|That one was for the dogs.
+st2c|Wenna|That one was for the kettle. You trod on it.
+st2d|Wenna|Slowly, now. He carried me the whole of this way, once. With my leg broken. He sang.
+st2e|Wenna|There. That's how far it was. I wanted somebody else to know.
+st2f|Wenna|He took my good knife, and he never said. He was always so careful to say. Is he one of yours?
+st2y|Morrow|There was a letter. He meant to bring it back on Thursday.
+st2z|Wenna|Thursday. The daft man. The daft, daft man.
+st2n|Morrow|Ask him yourself. Rise.
+st2x|Wenna+|Which way did he go?
+st3a|Idony|Don't get up! Oh. You are up. I'm writing the last book. I have eleven questions, and I think that we've time for three.
+st3b|Idony|Does it hurt them?
+st3c|Idony|What was the first thing that you missed?
+st3d|Idony|If I wrote down that you were sorry, would it be true?
+st3e|Idony|Thank you. Nobody ever stays for the questions. I only need an ending now.
+st3y|Morrow|Finish it. I will wait.
+st3z|Idony|Really? I'm very slow. I do a lot of crossing out.
+st3n|Morrow|Here is your ending. Rise.
+st3x|Idony+|Oh. That's what it's like. I had better write that down.
+st4a|Hester|You! You've got legs. The boy never came back, and this has to be up at the barracks while it's still warm.
+st4b|Morrow|Do you know what I am?
+st4c|Hester|I know what time it is. It's for Ned. He'll be the one who's crying. Off you go!
+st4d|Hester|It's gone cold. Never mind, love. There's always another one in the oven.
+st4e|Ned|Is that? Is that one of Hester's? It's still warm.
+st4f|Ned|You're kind.
+st4g|Morrow|It costs nothing.
+st4h|Ned|They said that you'd be taller.
+st4y|Morrow|Eat it while it is warm.
+st4z|Ned|There's plenty. Do you want half?
+st4n|Morrow|I had forgotten bread. Rise.
+st4x|Ned+|I'm not hungry any more.
+st5a|Maud|Two thousand and eleven. That's how many I have put down. And you keep on getting them up again.
+st5b|Morrow|There are a great many more of them than there are of you.
+st5c|Maud|I know that. I'm not daft. I am asking you for one. Just the one. You can pick.
+st5d|Maud|What was the name?
+st5e|Maud|Thank you. There you are, love. Two thousand and twelve. You have a good sleep.
+st5f|Maud|No. Well. I'll be here, if you think again. I've plenty to be getting on with.
+st5n|Morrow|I would rather have you. Rise.
+st5x|Maud+|Who is going to do the digging?
+st_all|Mother|Six of them, and not one of them ran. We must have been doing it wrong, my darling. We must have been doing it wrong all along.
+# the last service
+nv1|Odile|You are late. We began without you.
+nv2|Morrow|What is it that you are singing?
+nv3|Odile|The evening service. They sang it on the first night that the sun came back, and we have sung it every night since. A hundred years. We have never once missed.
+nv4|Morrow|You will miss tonight.
+nv5|Odile|We shall see. From the top, please, everybody. And do try to watch me, and not it.
+nv_w|Mother|The windows, my darling. That light is only borrowed. Break them, and make her give it back.
+precentor_1|Odile|Keep together! Altos, you are dragging!
+precentor_2|Odile|If it goes dark, you know it by heart. You all know it by heart.
+nv6|Odile|Ah. There goes the last of it. Well. Softly, then.
+nv7|Odile|Did we finish? I could not hear the end.
+nv8|Morrow|Nearly.
+nv9|Morrow|Let them finish it.
+nv10|Mother|You stood there for the whole of the last verse, with your hood down. I saw you.
+nv11|Morrow|You will sing for me now. Rise.
+nv12|Odile+|In what key?
+# the dead at work
+qt1|Mother|They have gone back to work, look. Nobody told them to.
+qt2|Morrow|Nobody told them to stop.
+# the library, after hours
+st1|Mother|They wrote everybody down, my darling. Nine hundred years of them. Every name, and the place that it was put.
+st2|Tansy|All the rest have gone down to the chapel, miss. You could go down as well.
+st3|Quill|And who would look after them, Mister Tansy? There are nine hundred thousand people in this room.
+st4|Tansy|It's only you and me in this room, miss.
+st5|Quill|That is what everybody says. Go and do your rounds. And oil that wheel.
+st6|Mother|That is all three. Now find somewhere to sit, and read.
+st7|Mother|They will see you, if you let them. She cannot. She will hear you. So walk, and listen for the clock.
+qh1|Tansy|Who's that?
+qh2|Tansy|Hello? Lamb? Is that you?
+qc1|Tansy|Oi! You can't be in here!
+qc2|Quill|There you are. Out, please. We are closed.
+qk1|Quill|Is somebody there?
+qk2|Quill|I know every board in this room.
+qk3|Quill|Mister Tansy? That was not you.
+qr1|Quill|Sit down. I will find you somebody.
+sq1|Quill|That is all three. You walk very softly, for somebody so heavy.
+sq2|Morrow|You heard me.
+sq3|Quill|I heard you come in. I wanted to know which name you were after. It is nearly always somebody's mother.
+sq4|Morrow|Read me mine.
+sq5|Quill|Morrow. Burned at Dawnhold, on the first day of the light. The Paupers' Field, row nine. Mourners, none.
+sq6|Quill|Then somebody has crossed out none, and written one. That is my grandmother's hand. She had this desk before me.
+sq7|Quill|She used to say that a man had taught her to read, once, in the dark, with a finger on the page. She never would tell us who.
+sq8|Morrow|Put it back on the shelf.
+sq9|Quill|I was going to. You may come again. Quietly.
+sq10|Mother|A finger on the page. You never told me that.
+sq11|Morrow|You will read them to me. All of them. Rise.
+sq12|Quill+|Which letter shall I begin with?
+bt1|Oda|There they are. That is everybody we have ever lost, coming up the hill.
+bt2|Man1|Marshal. That is my brother. In the second row.
+bt3|Oda|I know. Mine is in the first.
+bt4|Oda|You may weep. Nobody here will mind. But you will do it standing up, and you will do it facing that way.
+bt5|Morrow|They have put everybody they have left on one hill.
+bt6|Morrow|I have brought everybody they had before.
+bt7|Morrow|Walk.
+bt8|Oda|Reserves! To me! Everybody who can stand!
+bt9|Oda|They do not get tired. Then neither do we.
+bt10|Morrow|Not one of them ran. I shall be needing all of them.
+bt11|Morrow|Turn it round.
+be1|Oda|There are forty thousand people behind that gate. I have been counting them all day, so that I would not count these.
+be2|Morrow|You lost.
+be3|Oda|I knew that at breakfast. I stayed so that they could finish theirs.
+be4|Oda|If there is anybody still in there, behind that face. Give me one hour. I can get the children out by the river gate.
+be5|Morrow|One hour.
+be6|Oda|I do not know what to say to you. I will not say thank you.
+be7|Mother|One hour? What for?
+be8|Morrow|They make a noise. I do not care for it.
+be9|Morrow|They will not open that gate for me. They would open it for you. Rise.
+be10|Oda+|Forty thousand. I will call them out in order.
+sc1|Morrow|They have shut the street.
+sc2|Fem0|This way! One at a time! Do not look down, my love. Look at me.
+sc3|Morrow|There are people on the bridges.
+sc4|Mother|Then cut them.
+sc5|Morrow|Nobody else goes home that way.
+sc6|Morrow|I thought it would fall down by itself.
+sc7|Old|Come in, then, if you are coming. Everybody else has run off. Sit down. You look dreadful.
+sc8|Old|I have laid for two. I always do.
+sc9|Man1|Street by street! Make him knock on every door!
+sc10|Mother|You left the bridges.
+sc11|Morrow|I was busy.
+pd1|Pedlar|Evening. I sell to anybody. It saves a great deal of arguing.
+pd2|Pedlar|No refunds. I shall be in the next valley, and you will be dead. Well. You take my meaning.
+pd3|Pedlar|Back again. You are the only one who still pays.
+ds1|Man3|I am done. I have thrown it in the ditch. Please. I only signed for the boots.
+ds2|Man3|You are... really? Right. Right. Thank you. Right.
+bo1|Man4|No, no. He is taller than that. And he does not say please.
+tl1|Mother|They can do more than die for you, you know. Ask them.
+tl2|Morrow|Well done. I did not know you could do that.
+cl0|Baker+|There were going to be three hundred loaves. I had only done the one. Would you mind?
+cl0b|Baker+|There. That is all I wanted. You can smell it from the road.
+cl2|Fem1|Please. We are only sitting with him. It is only until morning.
+cl9|Mother|Somebody was teaching, when the cold came in. Nobody liked to interrupt.
+cl11|Sweeper+|He is not in. He has not been in for two hundred years. Mind the floor, it is wet.
+cl11b|Sweeper+|You do it differently. He used sums.
+cl14|Hider|Do not tell them I am here. No. Do not tell you I am here. Oh dear.
+cl14b|Hider|I know where everything is. Everything. I am a very nervous man, and I have written it all down.
+cl16|Surgeon|There are eight of them, and I have run out of everything but chairs. Whatever you are going to do, do it quietly. They are asleep.
+cl16b|Surgeon|Thank you. I will sit with them. You can go up now.
+cl16c|Surgeon|No. No, no. Not in here. Not in here.
+hh1|Mother|There is something in this wood that is older than either of us. It only walks at night.
+hh2|Morrow|It has been here. It is not afraid of anything.
+hh3|Mother|Quietly. It has heard of you. It was not impressed.
+hh4|Morrow|There you are.
+hh5|Mother|It is not one of theirs, my love. It is not one of ours either. You could leave it be.
+hh6|Morrow|You will carry me.
+hh7|Morrow|Go on, then. Somebody ought to.
+wd1|Morrow|Stay here. Look after it. Try not to frighten the ones who are left.
+gf1|Mother|You have said that one so often that it has started to listen to you. Tell it what you would like it to be.
+lc1|Morrow|I could stop at any time.
+kn1|Mother|You are beginning to know what they are thinking. It is mostly about their knees.
+ca1|Morrow|You have done well. What would you like to be?
+ca2|Mother|You asked. Nobody has ever asked one of them before.
+st1|Mother|Look up, my love. They have started putting you in the sky.
+st2|Morrow|That one was not there when I was alive.
+st3|Mother|Another. The lamplighters will be so cross.
+yr1|Mother|You have been dead longer than anybody. It is starting to count.
+hd1|Morrow|Hold still.
+up1|Morrow|Everybody up.
+lh1|Mother|There you are. That is what you look like.
+fg1|Nan|It was going to close. I told them it was not. Some of them stayed to see what I would do about it.
+fg2|Nan|Skulls on the rail. They grow back. Do not ask me why, I only take the tickets.
+fg3|Nan|Hit the pad, ring the bell. Everybody thinks that it is about being strong.
+fg4|Nan|Five hounds, all bone. I would not give you a penny for any of them. You may, though.
+fg5|Nan|One of yours, one of theirs. Whoever is standing up at the end.
+fg6|Nan|Well. I have seen better. I have been better. Here.
+fg7|Nan|That is the best I have seen this year. It has been a poor year.
+fs1|Mother|I did not know that you fished.
+fs2|Mother|You are very good at waiting. It was the first thing that I noticed about you.
+fs3|Mother|That is Nobody. He was here before the lake was.
+ft1|Voss+|Aye. She will like that.
+lt1|Mother|You can see all of it from up here. It is not a very big country, is it?
+cr1|Voss+|Ship. She has not seen us.
+cr2|Voss+|There is a man out there. He is rowing the wrong way.
+cr3|Mother|That is the church. They never took the bell down.
+cr4|Voss+|There ought to be a rock, about here.
+cr5|Voss+|Nobody look over the side.
+cr6|Voss+|They have been practising.
+bl1|Mother|They let the water in, to keep you out. They forgot to tell the people in the churchyard.
+bl2|Sexton~|You will be here for the service. Somebody rang, and so we all got up. I thought that it was Sunday.
+bl3|Sexton~|Four of them have not come in. They have their handbells. They cannot find the door, it is the light down here. Would you?
+bl4|Sexton~|That is everybody. That is everybody that there ever was.
+bl5|Sexton~|They went to such trouble, up there. The whole street, and the orchard. It was to keep somebody out. Nobody has ever come down to say. Did it work?
+bl6a|Morrow|It worked. He never came.
+bl6b|Sexton~|Oh, good. Oh, I am glad. Then we can all lie down. Mind the step, on your way up.
+bl7a|Morrow|He is standing in front of you.
+bl7b|Sexton~|Oh. Well. Then you had better have the ringers. They were never any good at lying down.
+bv1|Loaf~|Small, or large? You will have to be quick. They go soft so soon, down here.
+bv2|Wash~|It has been out for a month. I would not call it dry.
+bv3|Draughts~|It is your move. It has been your move since Michaelmas.
+bv4|Vicar~|We will wait for the bells. One does not start without the bells.
+bw1|Treble~|Is it time? I lost count.
+bw2|Second~|I kept on ringing. I thought that somebody would say when to stop.
+bw3|Third~|What cold hands you have. Oh. So have I.
+bw4|Tenor~|Are the others in? They will have started without me. They always do.
+wi0|Marl|I have done the mill's accounts for thirty years. I knew what every one of those seven was owed. I never wrote them down for anybody else.
+wi0r|Marl|Fourteen crowns. The mill had not paid me since the spring. It was only writing. I am always so careful with my sevens.
+wi0w|Marl|No. No, ask anybody. I sat with Joan's mother. You are not listening. They did not listen, either.
+wi1|Pollard|I built it. I was paid for the timber, the same as for a barn. I have not built a barn since.
+wi1r|Pollard|Two crowns a name. I had the timber cut already. I thought, well, somebody will only have to use it.
+wi1w|Pollard|I only made the thing. You would like it to be me. So would I, some nights.
+wi2|Rusk|I prayed with every one of them. The stranger did not know the words, and so I said his as well.
+wi2r|Rusk|They told me things. It is what I am for. And then I told the Reeve. I thought that was what I was for.
+wi2w|Rusk|I forgive you. I am sorry. It is only habit.
+iq1|Mother|Somebody gave him those names, child. Somebody who had eaten breakfast with them.
+iq2|Morrow|It was you.
+iq3|Mother|There. Now they can rest. Or whatever it is that you have them do.
+iq4|Mother|Oh. No. That was not the one. I think that the other one has just taken the good horse.
+co1|Queen|Oh, you came. They still write, you know. I do the easy ones. I have kept you the others.
+co2|Queen|That was the last of them. I think that they would have liked you, if you had come in by the door.
+co3|Queen|That was the last of them. I shall say that it was me. They are quite used to being disappointed in me.
+gn1|Mother|They have come to fetch her home. Get behind her, child. It is not often that one gets to stand behind her.
+gn2|Mother|They have built a tower. It does seem a great deal of trouble to go to.
+gn3|Mother|They have stopped. Look how far away they have stopped.
+gn4|Mother|They have tied a rope to her, and gone home. You can untie it in the morning.
+hale_f|Hale|Get off me. Get off!
+hale_k|Hale|It's down. Somebody tell the village. It's down.
+hale_r|Hale|You were dead. I stood over you until it was light.
+elowen_f|Elowen|I'm all right. I'm all right. Don't look.
+elowen_k|Elowen|Rest now. Please. Please, just rest.
+elowen_r|Elowen|I prayed for you, you know. I will not do it twice.
+bram_f|Bram|Hah. Good. That was good.
+bram_k|Bram|Leave it for the crows. No. Not even them.
+bram_r|Bram|I knew you'd get up. I left the lamp on.
+ysolde_f|Ysolde|One moment. I have dropped my place.
+ysolde_k|Ysolde|And that is the end of the lecture.
+ysolde_r|Ysolde|You came back for the second half. So few of them do.
+cassian_f|Cassian|Not on my knees. Not here!
+cassian_k|Cassian|It's over. It's over. Why doesn't it get light?
+cassian_r|Cassian|I buried you. I said the words!
+mother_f|Mother|Oh. You hurt me. Good. That was good.
+mother_k|Mother|There. Sleep. I will wake you when I have thought of something.
+mother_r|Mother|I did not call you this time. You got up by yourself.
+nan_f|Nan|Hold on. Hold on, that's my bad knee.
+nan_k|Nan|Somebody get him a drink of water. Well. Pour it on him.
+nan_r|Nan|Back again? I like a trier.
+captain_f|Voss|Ha! Who let you aboard?
+captain_k|Voss|Over the side with it. Mind the paint.
+captain_r|Voss|You float, then. I did wonder.
+nt_end|Mother|All of them. And it is not even light yet. What would you like to do now?
+tw_open|Mother|They have been putting up beds. I did not ask them to. Did you ask them to?
+tw_sent|Mother|Off they go. They have taken a packed lunch. I do not know why.
+tw_seat|Mother|There. Sit. You never sit.
+tw_r1|Mother|It is not a field any more. There is a path. People have been wiping their feet.
+tw_r2|Mother|Somebody has started calling it home. I heard them. They did not know that I was there.
+tw_r3|Mother|It is a town. You made a town, out of what everybody else had finished with.
+tw_r4|Mother|They can see the lamps from Dunmere. They have started setting their clocks by them.
+tw_r5|Mother|I was never given anywhere to live. It had not occurred to me to ask. It is very good, child. It is very, very good.
+vs_widow|Aske|My husband is with you. He is the one who leans to the left. I do not want him back. I wanted to know if I could sit with him, on Sundays.
+vs_widow_0|Aske|Thank you. I have brought a chair.
+vs_widow_1|Aske|No. He never was any good with faces.
+vs_tax|Pell|This field has not paid since the spring. Eleven crowns, four and a half pence. I am aware of what you are. It is still eleven crowns.
+vs_tax_0|Pell|Then we are quite straight. I shall put you down as a going concern.
+vs_tax_1|Pell|Is there a pension? No. No, I suppose that there would not be. Yes, then.
+vs_digger|Loam|I dug most of these. I went off when you got up, and I have not found anything else that I am any good at. I will not look at you, if that helps.
+vs_digger_0|Loam|Right you are. I will start at the end.
+vs_digger_1|Loam|Do they? Do they do the corners?
+vs_painter|Ivey|I paint people. I have painted everybody in the county, some of them twice. I should like to do you, before somebody kills one of us.
+vs_painter_0|Ivey|Chin up. No. The other one was better. There. I have made you a little taller.
+vs_painter_1|Ivey|All of them? In a row? Oh, I would like that. I would like that very much.
+vs_bard|Larkin|I have got a song about you. It has got a very good chorus. There are eleven verses, and you do not come out of it well in any of them.
+vs_bard_0|Larkin|Then everybody else had better join in.
+vs_bard_1|Larkin|Everybody says that. All right. There are ten.
+vs_bird|Girl|He was called Admiral. He was only a sparrow. I know it is meant to be people. I only wanted to ask.
+vs_bird_0|Girl|Oh! Oh, he is cross! He was always cross!
+vs_bird_1|Girl|All right. Can he sleep here? It is quieter than our garden.
+vs_knight|Vayne|I am eighty-one. I have not come to stop you. I have come because I have outlived everybody that I ever fought beside, and you seem to have most of them.
+vs_knight_0|Vayne|There you are. There you all are. Move up.
+vs_knight_1|Vayne|I have been. It is very tidy. Well. I shall sit on your bench for a bit.
+vs_priest|Osmund|I am going to try to save you. I should say so at once. I have a list of arguments. There are nine, and I have had soup.
+vs_priest_0|Osmund|And that is nine. You did not say anything. That is further than I have ever got with anybody.
+vs_priest_1|Osmund|Oh. Oh, dear. No, I had not thought of that. I shall have to go and have a walk.
+vs_cook|Bunn|I cook. It is the only thing that I do. I came past, and there were forty of you, and not one plate.
+vs_cook_0|Bunn|That is what they all say. Sit down.
+vs_cook_1|Bunn|You are a rake. When did you last have anything hot?
+vs_stranger|Wilfred~|Is this the queue? I was told that there would be a queue. I have been walking since the funeral, and everybody that I ask just screams.
+vs_stranger_0|Wilfred~|Oh, good. It has moved along very nicely.
+vs_stranger_1|Wilfred~|It always is. Thank you. You have been very helpful.
+vs_census|Census|Name. Occupation. Number of persons sleeping in the household on the night of the first. I see. And how many of those would you say were persons?
+vs_census_0|Census|All. Of. Them. Good. You would be surprised how few people say that.
+vs_census_1|Census|I did. They all gave the same name. I think that it was yours.
+vs_deserter|Lyle|They said the dead do not ask you to go over the wall first. Is that true? I have got a sword. I would rather not use it on anybody.
+vs_deserter_0|Lyle|I can do that. I am good at that. I was afraid of the dark, so I had to be.
+vs_deserter_1|Lyle|Then I would sooner be one of those, if it is all the same to you.
+vs_doctor|Quince|I teach anatomy, to eleven young people, from a drawing. You will see my difficulty. I would only need to borrow one. I would bring it back.
+vs_doctor_0|Quince|They asked it questions. It pointed. I have never known them so quiet.
+vs_doctor_1|Quince|No. No, quite right. I should have been ashamed of you if you had said yes.
+vs_suitor|Grey|I met a lady, on the road, when I was seven. She was very pale, and she knew my name. I have not married. I wondered if she was at home.
+vs_suitor_0|Grey|Does she? Did she say anything else? No. No, that will do. That will do very well.
+vs_suitor_1|Grey|She did once. I shall leave the flowers here.
+vs_mason|Tarrant|I have been round your stones. Half of them are spelt wrong. I cannot sleep for it. I will do the lot for nothing, if somebody will tell me the names.
+vs_mason_0|Tarrant|Slower. How many Ns? She will want both of them. There.
+vs_mason_1|Tarrant|I should hope so. I am only fifty.
+ts1|Mother|That is Tallowcross. They shut the gates themselves, in the spring, and from the inside. It was so that nobody else would get it.
+ts2|Mother|Not yet. They are very stubborn, in there. Get a little worse first.
+ts3|Mother|I did not do this one. Everybody always thinks that I did. It was only an illness. They happen.
+ts4|Ferrow~|Halt there! Nobody goes in, and nobody comes out! I have got a brother in there. I have not let him out either!
+ts5|Mother|They sent the children over the wall in baskets, the very first week. All of them. It is the only thing that anybody here agrees went well.
+tr1|Mother|There is a cart, in the road. The man who pushed it died on Tuesday. Somebody ought to do it.
+tr2|Mother|You have to ring the bell. And then you have to say it.
+tr3|Mother|All of those years, going round at night with a shovel. You only ever had to ask.
+tp1|Mother|They are putting lime on them. It is so that nothing will get up. Somebody in there has been very sensible.
+tp2|Mother|That is all of them up. They are quite cross.
+tp3|Mother|That one has gone white. Never mind. Never mind.
+tp4|Mother|He thought that it was his fault. They always do. It is very rarely anybody's fault.
+or1|Sorrel~|Whoever that is, you are tracking mud through a hospital.
+or2|Sorrel~|The number that went into the pits, and the number in the pits, do not agree. I have checked it four times. I take it that this is you.
+or3|Sorrel~|That still has been lit since April. Do you know what comes out of it? It works. That is what comes out of it. It works.
+or4|Sorrel~|No. No, no, no. Right. I have still got what is in the bag.
+mt1|Morrow|Bring out your dead.
+mt2|Morrow|Bring out your dead! Bring out your dead!
+mt3|Morrow|This is as far as I go. Everybody off.
+td1|Da|Two. My mother, and her sister. They would not be put in separate sheets. I hope that is all right.
+td2|Morrow|This one is empty. No. It is not empty.
+td3|Db|There is nobody dead here. Go away. There is nobody dead here.
+td3a|Db|She was going to wake up. I had put the kettle on.
+td3b|Db|Thank you. Come tomorrow. I shall be more sensible tomorrow.
+td4|Dc|Take him quickly. They come and pray at us, if we are slow.
+td5|Ossie|It is me that you have come for. Only I have not quite done it yet. I was hoping that you could wait.
+td5a|Ossie|I had a boat. She was called the Patience. I never once got her to go in a straight line.
+td5b|Ossie+|Is that it? Is that all that it is? Well. Where are we off to, then?
+td5c|Ossie|No. No, quite right. You are busy.
+td6|Dd|You never take anything. The last man always took something. Here. It is off his cart. He would want it rung.
+td7|Barber|We have got one for you, and he is fighting us about it. Hold the door, would you? Oh. Oh, it is you.
+td8|Morrow|Five of them. They had laid the table.
+td_a|Da|Two more. I have stopped asking why.
+td_b|Db|No. Well. Yes. Give me a minute.
+td_c|Dc|One. He was no trouble.
+td_d|Dd|Nobody tonight. Have some bread, for the road.
+td_e|Da|It was the whole of the top floor. Nobody had heard them.
+td_n1|Db|Nobody! Nobody tonight! Say it again. I like to hear you going past.
+td_n2|Dc|We are all still here. All three of us. Thank you for asking.
+td_n3|Dd|No, love. Try next door.
+td_s|Dd|Is that the cart? We have got nobody. We have got nobody at all! Would you like some soup?
+so1|Sorrel|Wipe your feet.
+so2|Morrow|You are the doctor.
+so3|Sorrel|I am a doctor. There were nine of us. I had eleven thousand people in this town, in the spring. I have got nine hundred left, and I know all of their names.
+so4|Morrow|I have got most of the others.
+so5|Sorrel|Yes. I thought that you might. The numbers would not add up, and I do hate that. You may not have any more.
+so6|Mother|She is not afraid of you at all. I do like her.
+so_1|Sorrel|Light the smoke. All four of them. Now, please.
+so_2|Sorrel|Right. Then I shall have to try it on myself.
+so_r|Sorrel|Back again? Well. You are nothing if not regular.
+sorrel_f|Sorrel|I am quite all right. I have only sat down.
+se1|Sorrel|Ah. Well. That is that, then. What time is it?
+se2|Morrow|It is nearly morning.
+se3|Sorrel|The bottle on the left. Two spoons, morning and night. They have to be told to finish it. People never finish it.
+se4|Morrow|They would only have got better.
+se5|Mother|Nine hundred. We are going to need a great many more beds.
+se6|Morrow|Two spoons. I will tell them.
+se7|Sorrel+|You have written that down wrong. Give it here.
+se8|Mother|You left it for them. I saw you do it. I shall not say anything to anybody.
+dc0|Carter~|Bring out your dead! Mind your backs! Bring out your dead!
+dc1|Mother|They had got four on it already. How thoughtful. It saves you the walk.
+dc2|Mother|I like it when they bring them to you.
+mk1|Mother|You have got somebody else's face on. It suits you. The other one was getting thin.
+mk2|Mother|Another one. I wonder who is nailing them up. I wonder what they think will happen.
+mk3|Mother|That is all of them. There was one more, after all. It has been on my wall. I had thought that it was a picture.
+pt_plague|Mother|Oh, that one. I used to know somebody who went that way. You could always hear him coming.
+# the villages
+vd0a|Vd0|Mind the step. I have not hung the door yet. That is forty hinges I have done since we came back. Every one of them had been kicked in from the outside.
+vd0b|Vd0|Dickon Rudge has the watch at night. He asked for it. He had it the last time, too. You did not hear that from me.
+vd0c|Vd0|Hal? Hal! It is only me. You can come out. I have brought your coat.
+vd0d|Vd0+|I have still got the hammer. Is there anything that wants mending?
+vd0g|Vd0|She has left the tub out. She has never left the tub out. It has gone cold. I have not liked to empty it.
+vd1a|Vd1|I do everything twice. You can still smell the smoke in it, if you only do it the once. Can you not smell it?
+vd1b|Vd1|He goes out, some nights. He thinks that I am asleep. He takes his brother's coat with him, and he brings it back again.
+vd1c|Vd1|Who is that singing? That is ours. He made that up for me. How do you know that one?
+vd1d|Vd1+|Will? Are you there? Keep talking, and I will find you.
+vd1g|Vd1|He went out with the coat. He has always come back before. I have left the door for him. It is a good door. He made it.
+vd2a|Vd2|Eleven shillings. It wants to be twenty. How much is a ring, do you know? A small one. She has got small hands.
+vd2b|Vd2|Rosie goes up to the Paupers' Field of a Sunday, with a loaf. Her father is in there somewhere. Nobody ever told her which one.
+vd2c|Vd2|Rosie? I have brought it. It is only brass. I thought, to be going on with.
+vd2d|Vd2+|Eleven shillings. You can have it. I do not think that they take it here.
+vd2g|Vd2|She would not go without saying. She says goodbye to the hens.
+vd3a|Vd3|Yesterday's is a penny. The hens have the ends. And if Jem Pask sent you, it is still no. He is very sweet.
+vd3b|Vd3|Agnes does not talk to her brother. Not one word, since. She puts his supper on the wall, and goes in.
+vd3c|Vd3|Is it this one? There is no name on it. How do you know that it is this one? Oh. Hello, Dad.
+vd3d|Vd3+|It is quite warm, once you are in. Somebody should tell them.
+vd3g|Vd3|Jem has not been for his penny loaf. Four days. I have kept them all. I do not know why I have kept them.
+vd4a|Vd4|I do the wall, sundown to sun up. I asked for it. I do not get tired. People keep telling me that I must get tired.
+vd4b|Vd4|That Simon writes songs, you know. His own. Nobody has ever let him get to the end of one. They want the one about the goose.
+vd4c|Vd4|Stand still. Who is there? I can see you. I was awake. You tell them. I was awake.
+vd4d|Vd4+|I can see everything from here. I do not have to blink at all.
+vd5a|Vd5|Sit down. You are a dreadful colour. My bag is by the door. It is always by the door. Somebody always wants me at three in the morning.
+vd5b|Vd5|Bet Amory puts two cups out, every night. There is only the one of her. I asked her who it was for, and she said that he was late.
+vd5c|Vd5|Where is he? How long has he been lying here? Hold the lantern up. There is nobody here.
+vd5d|Vd5+|Put your tongue out. No. Never mind. We shall start with something easier.
+vd5g|Vd5|His supper is still on the wall. I went out and spoke to it. I said, Dickon, it is all right. I said it quite loudly.
+vd6a|Vd6|They will want the goose again tonight. They always want the goose. I have played for nine weddings, and I have never once danced. You need both hands for this.
+vd6b|Vd6|Jem Pask has had three lessons off me. He dances like a man putting out a fire. It is for Rosie Bell. He thinks that I do not know.
+vd6c|Vd6|It is in four parts. The last one is rather quiet. You will say, if you want to go?
+vd6d|Vd6+|That was the end. That was how it ended. Did you hear it? Nobody got up.
+vd7a|Vd7|Good morning. You are up early. For you.
+vd7b|Vd7|Lettice was to have had the other brother. Hal. She had the dress cut, and everything. He has never asked her about it, and she has never said.
+vh0a|Vh0|Stannard. Four hundred acres, from the church to the stone. I say the stone. It used to be four hundred and one.
+vh0b|Vh0|That lad has been thatching the same roof since Easter. You can see the whole road from up there. I do not think that he is looking at the roof.
+vh0c|Vh0|Where is it? Hold that light down. There! That is a yard, if it is an inch! Is that you, Joss?
+vh0d|Vh0+|It does not matter now whose it is. I should still like to know.
+vh0g|Vh0|She has left a pie out, with a cloth on it. It has got my name on. She has never put my name on one.
+vh1a|Vh1|Fine evening. You have not seen a stone, have you? About so high. I only ask because I know where it is.
+vh1b|Vh1|Edith Fell is making a wedding dress. She says that it is for a customer. It has been for a customer for eleven years.
+vh1c|Vh1|Evening, Hugh. No. I was only leaning on it. Hugh?
+vh1d|Vh1+|An inch at a time. Twenty years. He never once looked down.
+vh1g|Vh1|I went out on Saturday, and there was nobody watching. I put it back. All of it. It took me all night.
+vh2a|Vh2|There are forty for supper, and I have got two hands. Take that. No, by the edge, it is hot. Good. You may stay.
+vh2b|Vh2|Twenty years he has been measuring that field. He goes out in the dark, with a piece of string. He thinks that I think he is in the barn.
+vh2c|Vh2|Where are they? If either one of you has hit the other I shall. Put the lantern down. I do not want to see it.
+vh2d|Vh2+|I moved it back. Every Sunday. Somebody had to.
+vh2g|Vh2|I have cooked for forty, and there is one plate. I keep putting it out. I put the string next to it.
+vh3a|Vh3|They are all called Margaret. It saves time. They will not come near you. That is funny. They will go to anybody.
+vh3b|Vh3|Gaffer Pym killed the necromancer. He will tell you. It was a different hill last week.
+vh3c|Vh3|Oh, you poor little thing. Come on. Up you come. It is cold. It has been dead for hours.
+vh3d|Vh3+|They come to me now. They all come. They are not afraid of anything any more.
+vh4a|Vh4|You are looking at the man who killed the necromancer. Up on the hill. With this hand. It was this hand.
+vh4b|Vh4|The Widow Crale rings that bell for everybody who goes. You want to see her face. She is looking to see who comes.
+vh4c|Vh4|Is it you that wanted me? I ought to say. I was never on the hill. I only did the soup.
+vh4d|Vh4+|Now, this is true. This part is true. I have met him.
+vh5a|Vh5|It is for a customer. She is about my size. She has put on a little, lately. But then, it has been a while.
+vh5b|Vh5|That girl has sat up with every sick lamb since she was nine. She lost one, once. You would have thought that it was a brother.
+vh5c|Vh5|You are not him. I could see that from the road. I came anyway.
+vh5d|Vh5+|It fits. It has never fitted before.
+vh6a|Vh6|You can see eleven miles from up there. There is a place where the road goes behind a hill. I have never seen what it does after that.
+vh6b|Vh6|I have seen Joss, from up here. Every Saturday night, with a crowbar. He moves it one inch. Then he goes home, and he looks ever so pleased.
+vh6c|Vh6|I have got the map. I drew it. That is the sea, there. I had some blue left over. Is it far?
+vh6d|Vh6+|Is this it? It is bigger than I drew it.
+vh7a|Vh7|That was for my husband. That one was for nobody. I only like to keep it from sticking.
+vh7b|Vh7|Martha goes out on a Sunday, after church, on her own, with a crowbar. I have never asked.
+vt0a|Vt0|Eleven traps. I walk them every morning. I have not had a thing out of them since we came back. It is a great deal of walking, for nothing.
+vt0b|Vt0|The lad calls himself Luke. You say Luke, and he is a moment late in looking round.
+vt0c|Vt0|Easy. Easy, now. I will have you out of there. There is nothing in it. It has been sprung. There is a button in it.
+vt0d|Vt0+|I let them all go. You may as well know. Every one. I just liked the walk.
+vt1a|Vt1|Sit. Eat. I do not know you, but I have counted you, so now you will have to come back.
+vt1b|Vt1|Big Ennis. He could lift that cart with me in it. He sleeps with the lamp lit. We do not say anything. We just buy more oil.
+vt1c|Vt1|Robin? That is five, and me. That is five, and me, and. Oh. It is me. I am the one who is missing.
+vt1d|Vt1+|Everybody sit down. I will count you. I will start again.
+vt1g|Vt1|I am one short. I have counted it four different ways. I have counted the dog.
+vt2a|Vt2|Mind your back! I am sorry. I did not mean to shout. It is only that it is getting dark, and I like to be done.
+vt2b|Vt2|She lost one, once. Mag. Winter before last. He had only gone for wood. She had the bowl out for him until the spring.
+vt2c|Vt2|You said that you would go in front. You have put it out. Why have you put it out?
+vt2d|Vt2+|It is dark. Oh. It is only dark.
+vt2g|Vt2|She has only gone after the white one. She is quick. She will have gone further than she meant to.
+vt3a|Vt3|I do not miss. That is not boasting. It is just quiet. You look at it until there is not anything else.
+vt3b|Vt3|Rafe's traps are never sprung. They have been opened. I know what a trap looks like, when somebody has opened it.
+vt3c|Vt3|Where? I do not see him. Do not move. There is something white, just behind you. It is looking at us.
+vt3d|Vt3+|I can hear his heart. The white one. He is a long way off.
+vt3g|Vt3|He must have taken the lamp. He would not have gone without the lamp. It is on the hook. That is another one.
+vt4a|Vt4|What? Oh. Yes. Luke. That is me. Luke. I am from the north. Or the west.
+vt4b|Vt4|Wyn is blind, but she has carved every one of us. She does you with her thumbs. She did me, and then she said, that is not a Luke.
+vt4c|Vt4|Are they gone? You are sure that it was a list? Was there a name on it? Was it Peter?
+vt4d|Vt4+|Peter. It is Peter. You can put that down.
+vt5a|Vt5|There you are. The birds stop, and then it gets cold, and then it is you.
+vt5b|Vt5|Corrie saw a white stag, when she was ten. It looked at her, and she did not shoot. She has been sorry about it ever since. Both ways.
+vs0a|Vs0|Tuppence a bunch. Not that one, at the back. That one is not for sale. That one is for my boy.
+vs0b|Vs0|He pays for my pitch, does Barnaby. He thinks that I think it is free. He shouts, so that I will not hear him doing it.
+vs0c|Vs0|There is always something on it. I come every Thursday. There is. That is mine. That is mine from Thursday. You said that there was nothing.
+vs0d|Vs0+|He is here. He has been here the whole time. You might have said.
+vs0g|Vs0|It has gone so quiet. He used to shout. I never told him, but I sold more, when he shouted.
+vs1a|Vs1|Halibut! Sorry. I was next to the cannon. Halibut! You would not think it, but I used to be quiet.
+vs1b|Vs1|That lad has had four fish off me this week. He puts three of them back. I do not know what he is doing. I do not think that he does.
+vs1c|Vs1|Cora! Cora? I have run all the way. Where is she? You will have to speak up.
+vs1d|Vs1+|It has stopped. The ringing. Oh, that is lovely. Listen to that.
+vs1g|Vs1|She has left the one at the back. She would not leave that one. It is Thursday tomorrow. I shall have to take it.
+vs2a|Vs2|Saint Cassian, sixpence. The Siege, tuppence. I have got one about the other fellow, but you have to ask for it, and I have to look round first.
+vs2b|Vs2|Old Thole writes letters for people. He reads them the answers, too. I have seen him. He writes those as well.
+vs2c|Vs2|So what did he really say? At the Gate? I have got him saying, behold. He did not say behold, did he?
+vs2d|Vs2+|I have got the last verse. I have had to change the tense.
+vs3a|Vs3|Name? No. Never mind. I have got a list already, and I do not like it.
+vs3b|Vs3|Dame Philippa feeds those birds every day, at four. She is dressed for something. Nobody has liked to tell her that it was forty years ago.
+vs3c|Vs3|I have told nobody. They would only say that I was tired. Show me. It is you. Of course it is. You are not even on the list.
+vs3d|Vs3+|Sergeant Tarn, reporting. There is nobody missing. I have found them all.
+vs4a|Vs4|That was in your pocket, that was. I was only giving it back. There is nothing in there, you know. There is not even a bottom.
+vs4b|Vs4|Corin has got eleven verses about the necromancer, and he cannot finish it. He was not there, see. He needs somebody who was.
+vs4c|Vs4|There is no carriage. There is never a carriage, is there? I would have done the same. What have you got in your pockets?
+vs4d|Vs4+|I have had a look. You have got everybody in here.
+vs5a|Vs5|Dear Mother. I am well. It is raining. A penny a page. They all want me to say that it is raining.
+vs5b|Vs5|Josiah puts a lamp out for everybody who goes. That is the rule, he says. He has been walking home in the dark for a week.
+vs5c|Vs5|You said that there was an answer. Is it in his own hand? He did his g's like. This is my writing.
+vs5d|Vs5+|Dear Thomas. I am well. It is not raining.
+vs6a|Vs6|You may sit. Not there. That is Gerald. He is a pigeon, but he was here first.
+vs6b|Vs6|Her boy was on the wall, at the Gate. Cora's. He was nineteen. He waved, she says.
+vs6c|Vs6|Nobody has asked me since. Well. You will have to lead. I am a little out of practice. How cold your hands are.
+vs6d|Vs6+|One, two, three. There. It never leaves you.
+vs7a|Vs7|Seventy-one, there are. I do them clockwise. If I do them the other way, I dream about it.
+vs7b|Vs7|Olive goes out again, after her shift. On her own. She knocks at the doors of the ones who went, in case they are back.
+vm1|Mother|Leave the gate open, and take your dead out of it. They will come back. They always come back to where they were happy.
+vm2|Mother|Put the hood up. Walk slowly. Say good morning. It is only another sort of digging.
+vm3|Mother|There. That one walked out to you. They keep so much better, when they have walked.
+vm4|Mother|You sent it home. I shall not ask. I am only going to remember that you did.
+vm5|Mother|Well. Now they know what you look like.
+vm6|Mother|An entire village, and nobody raised their voice. I could never do that. I always shouted.
+vm7|Mother|They have stopped dancing. You did that with good manners.
+ve0a|Vd6|I have finished it. The long one. I keep not playing it.
+ve0b|Vd0|I let him do it, Sim. Hal said go, and I went. I did not even argue.
+ve0c|Vd6|There would have been two of you, then. And who would there be to make the hinges?
+ve1a|Vd7|You are counting again. I can see your lips go.
+ve1b|Vd5|Nineteen. I could not do a thing for any of them. I know them in order.
+ve1c|Vd7|Then say them to me. I will do the even ones.
+ve2a|Vh0|I would give the lot, Gaffer. All four hundred acres. Only to catch him with his hands on it.
+ve2b|Vh4|When I was up on the hill.
+ve2c|Vh0|You were not on the hill.
+ve3a|Vh3|There is a bag under your straw. Margaret found it.
+ve3b|Vh6|It is not for anything. It is only so that it is packed. I have never been past the mill.
+ve3c|Vh3|You would say goodbye, though. You would come and say it.
+ve4a|Vh2|An inch, Joss. Every Saturday. At your age.
+ve4b|Vh1|She used to have me dig the garden, of a Saturday. After, I had to have something to dig.
+ve4c|Vh2|Come in for your supper. And bring the crowbar. I shall want it on Sunday.
+ve5a|Vt3|You could go round with a lamp, you know. Nobody would laugh.
+ve5b|Vt2|I would, if somebody else had it. In front. I do not like to see the place where it stops.
+ve5c|Vt3|I saw him again. The white one. I had him, Ennis. I only looked.
+ve6a|Vs7|Have you told her?
+ve6b|Vs1|Told who what? No. I said it to a haddock. It went very well.
+ve6c|Vs7|She can hear you from there, you know. Everybody can.
+ve7a|Vs3|Turn them out. There is nothing in here.
+ve7b|Vs4|I gave it all back. I only like to see if I can.
+ve7c|Vs3|I asked for twenty men. They sent me a whistle. Go home, Finch. Go the long way, where it is lit.
+vk0|VKit|Why do the hens run away from you? They do not run away from anybody.
+vk1|VKit|You got them all in! They never do that for me. They must really like you.
+vk2|VKit|Your hands are freezing. Do you want my scarf? I have got another one. I have not, but you can have it.
+vk3|VPip|There are eleven Margarets, and one Button. Button is the dog. He says that you smell like under the church.
+vk4|VPip|You dance very well. You dance like it is sad.
+vk5|VRobin|I am not lost. I am only further than I was. You can hold my hand, if you want. You do not have to be frightened.
+vk6|VRobin|It is all right. I found him in the woods.
+vk7|VDot|Gerald will not go to you. He goes to everybody. Are you a cat?
+vd7z1|Vd7|I have put out two cups. I put out two every night, and you have never come in.
+vd7z2|Vd7|My gran held my mother up, to see you burn. She said that you looked at them all as if you were learning them. That was how I knew you. The first day.
+vd7z3|Vd7|I let them go with you, because they were so tired of being frightened. That is what I have told myself. Sit down. It is only nettle.
+vd7y1|Morrow|It is very good tea.
+vd7y2|Vd7+|You have let it go cold. He always did.
+vd7n1|Morrow|Lock the door after me.
+vd7n2|Vd7|It has never had a lock. Will only did the hinges.
+vh7z1|Vh7|That is all of them. I have rung it for each one, and after the fourth, nobody asked me who it was.
+vh7z2|Vh7|You came to every one. You stood at the back, with your hood up. I thought, well. At least somebody comes.
+vh7z3|Vh7|There is nobody left to do it for me. Would you? It sticks. You have to lean on it.
+vh7y1|Morrow|I will lean on it.
+vh7y2|Vh7+|There. That was a good one. That one was for me.
+vh7n1|Morrow|There is nobody to ring it for. You are still here.
+vh7n2|Vh7|Then I shall have to go and be somewhere. I had forgotten that you could.
+vt5z1|Vt5|I have done everybody. Rafe, and Mag, and the big lad. Yours is the only one that I had to do without touching. Is it like?
+vt5z2|Vt5|They say that you have got a terrible face. May I? No. That is only somebody who has not been to bed.
+vt5z3|Vt5|I cannot be doing with an empty camp. I can hear all the places where they were. You had better have me as well. Or say good night, and I will do the door.
+vt5y1|Morrow|Good night, Wyn.
+vt5y2|Vt5+|Oh. I can see you. Well. They were quite wrong.
+vt5n1|Morrow|It is very like. I will keep it.
+vt5n2|Vt5|Mind how you go. The third step is loose. You will not have noticed. You have never once trodden on it.
+vs7z1|Vs7|You put one out for everybody who goes. That is what I was told, when I was a lad. And then I looked, and there was one left, and it was mine.
+vs7z2|Vs7|So I have lit them all again. It is against the rules. I thought, let it see what it looked like.
+vs7z3|Vs7|It is something, is it not? Forty years I have walked it, and I never once stood still.
+vs7y1|Morrow|I will put it out for you.
+vs7y2|Vs7+|Clockwise, now. Clockwise.
+vs7n1|Morrow|Leave them lit.
+vs7n2|Vs7|All seventy-one? They will have my job for that. Who will?
+ga1|Gall|Excuse me. Yes. Down here, by the jars. No, in the jar. That one. Good evening.
+ga2|Gall|Annet Gall, herbalist. I told them that it was the well. They hanged me on the Monday, and on the Tuesday it turned out to be the well.
+ga3|Gall|I have a pot, forty years of recipes, and no arms. You have arms. I think that we could come to something.
+ga4|Gall|Now then. What is on top is what is underneath. Put something in, see which way it wants to go, and stir. Keep it out of the scum.
+ga5|Gall|Oh, well done. I have not smelled that since I had a nose for it.
+ga6|Gall|That is soup.
+ga7|Gall|Soup again. Well. Somebody will be glad of it.
+ga8|Gall|It is catching! Mind the bottom. You will never get that off.
+ga9|Gall|That is as good as mine. Do not tell anybody that I said so. Who would you tell?
+ga10|Gall|Wait. Wait, I remember that one. My mother used to make it. Look in the pot.
+ga11|Gall|Oil. That will want throwing. Not in here, please.
+ga12|Gall|Blood. For them, then. That is thoughtful of you. I do not think that anybody has cooked for them in some time.
+ga13|Gall|Just there. Not too deep. You have done this before, I suppose, with larger things.
+ga14|Gall|Would you turn me round? No, the other way. I have been looking at that shelf since Thursday.
+ga15|Gall|I delivered half of Harrowfield. They came to see me hanged with their children on their shoulders. My children, I used to call them.
+ga16|Gall|If you see any lavender, I would be obliged. It is not for the pot. I just used to like it.
+ga17|Gall|Something is eating the labels. I do not mind. I know what they all are. I only mind not knowing what it is.
+ga18|Gall|Five of them. Here. You had better have my spoon. I cannot do anything with it but look.
+ga19|Gall|That is all of it. That is everything I know. It took me forty years, and it has taken you until now. Put the kettle on, will you?
+ga20|Gall|In the well. You put it in the well. I was hanged for that, and I had not even done it.
+ga21|Gall|No. Not that one, and not in a well. I will help you with most things.
+ga22|Gall|Do not give that to anybody that you are fond of. I gave it to my husband.
+ga23|Mother|There was a woman who could mend anybody, and they hanged her for it. I do so like a village.
+ga24|Gall|That is the one they were all afraid of. I only ever used it on a cat.
+ga25|Gall|You will be dead for about four seconds. It is very restful. I have been trying to get back to it.
+ga26|Mother|Drink it, little corpse. I should like to see what it does.
+# 2.4: Old Marigold
+wy1|Morrow|There is a dragon carved over this door. And there are flowers. Somebody has been leaving flowers.
+wy2|Mother|Marigold. She kept the pass open for three hundred years, and lit the fires at midwinter, and never once sent a bill. They buried her like a queen. A bone to each land, so that nobody would have to do without her.
+wy3|Morrow|Then nobody will mind if I borrow them.
+wp0a|Mudge+|Hello? Is that the parish? I've finished the drain. I did knock.
+wp0b|Morrow|How long have you been down there?
+wp0c|Mudge+|What day is it? No. Don't say. You can have a lend of me, if you like. I'm not doing anything with it.
+wp0d|Mudge+|Iron bars. I can't do bars. I can do under. I'm good at under.
+wp0e|Mudge+|That's a blessed lamp, that is. It doesn't half sting. They put them in for the damp.
+wp0f|Mudge+|One day's work, they said. You'll be out by supper.
+wp0g|Mudge+|That's her foot, that is. I used to think it would be bigger. No. No, I used to think it would be smaller.
+wp0h|Morrow|You can come up now, Dab.
+wp0i|Mudge+|Is it supper?
+wp1a|Morrow|A small skeleton by the hole, with a collar on. It has been waiting very politely.
+wp1b|Morrow|The tag says Button. And on the other side it says, if found, she is not lost.
+wp1c|Nell|Is that... Button? Button! Oh, you naughty girl. Oh, come here, you naughty, naughty girl.
+wp1d|Nell|Forty years. I said you'd come back when you were hungry. I said so to everybody.
+wp1e|Morrow|The end of her tail. It is a good deal longer than you are. You will manage.
+wp1f|Morrow|Good dog.
+wp2a|Quick+|Don't say anything. I'm counting. Forty-one paces, and a left-hand draught. There was a left-hand draught.
+wp2b|Morrow|They tell me that you never missed.
+wp2c|Quick+|Once. He was about nineteen. I have thought about it every day since, and I would miss him again. Now. Hold it until your arm shakes, and then a little bit more.
+wp2d|Quick+|That ring, up there. Somebody has hung the bridge on it. I wouldn't have, myself.
+wp2e|Quick+|Do you see what is over their heads? I am not telling you to. I am asking if you see it.
+wp2f|Quick+|Four ropes. They hung her wing up like that so that it would look as though she was still going somewhere.
+wp2g|Morrow|She will be.
+wp2h|Quick+|Well. I didn't miss any of those. I don't feel any better. I thought that you should know.
+wp3a|Verity+|I am not supposed to be talking to you.
+wp3b|Morrow|You took a vow.
+wp3c|Verity+|Thirty years, and not one word. And then I died, and do you know what the very first thing was that I did? I screamed. I was so embarrassed.
+wp3d|Verity+|The walls are only there for people who believe in them. The gold ones mean it.
+wp3e|Verity+|Those bells. They ring when one of us has said something. If you could. Loudly.
+wp3f|Verity+|Oh, that is much better.
+wp3g|Verity+|Here she is. We used to dust her. I did the tip.
+wp3h|Verity+|You did not say anything at all. The whole way. Thank you.
+wp4a|Dunny+|Who's that? It's nobody. It's not nobody, Mott, he is standing there. Tell him we're busy. We are not busy. We're dead.
+wp4b|Morrow|There are three of you.
+wp4c|Dunny+|There was only the one pour. We were all leaning over. You would have leaned over.
+wp4d|Dunny+|That wall is only bricks. I laid that wall. Then you'll not mind if I just...
+wp4e|Dunny+|Don't step in that. He knows not to step in that. You stepped in it.
+wp4f|Dunny+|They were going to cast her a new set, so that the old ones could have a rest. It was a nice idea. It was your idea. It was a nice idea.
+wp4g|Dunny+|Three pins. Knock them out, and she'll open. And then what? And then we've finished. Oh. Yes.
+wp5a|Lorne+|Twelve knights sit up with her, every night, in turn. There used to be thirteen. I fell asleep.
+wp5b|Morrow|For how long?
+wp5c|Lorne+|I am told that it was only a minute. They did not say anything. They moved the chairs up.
+wp5d|Lorne+|They will come one at a time. They would think it rude, otherwise. Keep the shield down until you see the blade move, and then be late. Only a very little late.
+wp5e|Keep|Sir Aubrey. You are late.
+wp5f|Lorne+|Yes. I am sorry. I have come to take my turn.
+wp5g|Keep|We kept the chair. You might have come back to it at any time. You silly, silly man.
+wp5h|Keep|Well sat, sir. Well sat.
+wp5i|Morrow|She is smiling. They all do, underneath.
+wyb1|Tobias+|Oh, I say. Is that her foot? I saw her go over, once. I was up a ladder. I waved, and she dipped.
+wyb3|Gall|That is three. You are never going to put that back together. You are. You absolutely are.
+wyb5|Mother|One more. I was afraid of her, you know. In all that long night, she was the only thing that was warm.
+wr1|Morrow|Six lands, and a bone in each, so that nobody would have to do without her.
+wr2|Girl|Nan? Nan, it's Marigold! She's got up!
+wr3|Edda|Come away from the window, love. Come away.
+wr4|Mother|Ask her what she wants.
+wr5|Morrow|She wants to know if the pass is open.
+wr6a|Morrow|There is no pass. There is only me.
+wr7a|Mother|There. That was the last of it. How quiet it is in there now.
+wr6b|Morrow|It is shut. It has been shut ever since you died. Would you like to see?
+wr7b|Mother|You have let her keep it. You will be sorry. You will be so sorry, and I shall be very interested to see it.
+wf1|Morrow|Oh. That is rather high.
+wf2|Morrow|They used to wave.
+ws1|Ferrow|Marigold! It's Old Marigold! Don't shoot, it's only... Oh, dawn. Shoot. Shoot!
+ws2|Gale|This is Captain Harriet Gale, of the College Balloon Corps, to whoever that is on the dragon. You will put her back, please.
+ws3|Gale|She used to fly along beside us. She liked the stripes. Load.
+ws4|Morrow|There goes the weather.
+ws5|Gale|I have sent the others home. It is only me, and the Second Wind. Come on, then. Come on, old girl. I do know that you can't help it.
+ws6|Gale|I was six. It was the coldest morning there has ever been, and she breathed on my hands.
+ws7|Gale|It's all right. It's all right. It is only down.
+ws8|Morrow|Nobody else is coming up here now. All of this is mine. It is very quiet.
+ws9|Morrow|I did not tell her to do that.
+ws10|Gale+|Is it always this cold, on her? No. No, it used to be warm.

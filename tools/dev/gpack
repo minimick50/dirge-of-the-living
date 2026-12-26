@@ -1,0 +1,8 @@
+#!/bin/bash
+# a packaged build with the tests left in, run by the trimmed engine
+cd ${DIRGE:-$HOME/necromancer}/game; T=${DIRGE_TMP:-/tmp/dirge}/tp; rm -rf $T; mkdir -p $T
+timeout 60 godot --headless --import --path . 2>&1 | grep -E "^ERROR|SCRIPT"
+/opt/gdbuild/venv/bin/python ../tools/repack.py ".godot/imported/*.scn" "assets/chars/*.res" >/dev/null; /opt/gdbuild/venv/bin/python ../tools/repack.py textures .godot/imported assets/tex >/dev/null
+cp export_presets.cfg $T/presets; sed -i 's#exclude_filter="tests/\*,#exclude_filter="#' export_presets.cfg
+timeout 90 godot --headless --path . --export-pack "Linux" $T/dirge.pck 2>&1 | grep -E "^ERROR|SCRIPT"; cp $T/presets export_presets.cfg; rm -f assets/tex/*.bc7
+cp /opt/gdbuild/godot-4.8-stable/bin/godot.linuxbsd.template_release.x86_64 $T/dirge; ls -la $T | awk '{print $5,$9}' | tail -n 3

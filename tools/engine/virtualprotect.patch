@@ -1,0 +1,12 @@
+--- a/platform/windows/os_windows.cpp
++++ b/platform/windows/os_windows.cpp
+@@ -2922,7 +2922,8 @@
+ 						LPVOID old_func = (LPVOID)first_thunk->u1.Function;
+ 						first_thunk->u1.Function = (DWORD_PTR)p_hook_func;
+ 
+-						VirtualProtect((LPVOID)(&first_thunk->u1.Function), 8, old_protect, nullptr);
++						DWORD was_protect = 0; // Windows insists on somewhere to put this, and fails without it
++						VirtualProtect((LPVOID)(&first_thunk->u1.Function), 8, old_protect, &was_protect);
+ 						return old_func;
+ 					}
+ 					original_first_thunk++;

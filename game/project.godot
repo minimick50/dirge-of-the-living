@@ -1,0 +1,78 @@
+config_version=5
+
+[application]
+config/name="Bring Out the Dead"
+run/main_scene="res://main.tscn"
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[autoload]
+Settings="*res://src/settings.gd"
+Game="*res://src/game.gd"
+Fx="*res://src/fx.gd"
+Sfx="*res://src/sfx.gd"
+Field="*res://src/field.gd"
+Mats="*res://src/mats.gd"
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+anti_aliasing/quality/screen_space_aa=1
+textures/default_filters/anisotropic_filtering_level=3
+
+[threading]
+worker_pool/low_priority_thread_ratio=1.0
+
+[shader_globals]
+corrupt_map={
+"type": "sampler2D",
+"value": ""
+}
+world_noise={
+"type": "sampler2D",
+"value": ""
+}
+vein_map={
+"type": "sampler2D",
+"value": ""
+}
+crack_map={
+"type": "sampler2D",
+"value": ""
+}
+world_size={
+"type": "float",
+"value": 1280.0
+}
+soul_color={
+"type": "color",
+"value": Color(0.2, 1, 0.6, 1)
+}
+haze={
+"type": "float",
+"value": 0.0
+}
+eye_line={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+player_pos={
+"type": "vec3",
+"value": Vector3(0, -99, 0)
+}
+wind={
+"type": "float",
+"value": 1.0
+}
+wet={
+"type": "float",
+"value": 0.0
+}
+trail_map={
+"type": "sampler2D",
+"value": ""
+}

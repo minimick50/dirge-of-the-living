@@ -1,0 +1,15 @@
+--- a/core/io/compression.cpp
++++ b/core/io/compression.cpp
+@@ -175,7 +175,12 @@
+ 	ERR_FAIL_V(-1);
+ }
+ 
++int64_t bod_unpack(uint8_t *p_dst, int64_t p_size, const uint8_t *p_src, int64_t p_src_size, bool p_ahead); // see bod.cpp
++
+ int64_t Compression::decompress(uint8_t *p_dst, int64_t p_dst_max_size, const uint8_t *p_src, int64_t p_src_size, Mode p_mode) {
++	if (int(p_mode) == 5 || int(p_mode) == 6) {
++		return bod_unpack(p_dst, p_dst_max_size, p_src, p_src_size, int(p_mode) == 6);
++	}
+ 	switch (p_mode) {
+ 		case MODE_BROTLI: {
+ #ifdef BROTLI_ENABLED

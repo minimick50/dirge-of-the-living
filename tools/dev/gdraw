@@ -1,0 +1,3 @@
+#!/bin/bash
+# gdraw WxH args : run tests/draw.gd on the software GPU
+R=$1; shift; timeout ${GT:-110} xvfb-run -a -s "-screen 0 1920x1080x24" godot --path ${DIRGE:-$HOME/necromancer}/game --rendering-driver vulkan --audio-driver Dummy --fixed-fps 20 --resolution $R main.tscn -- test=draw "$@" 2>&1 | grep -E "DRAW|SCRIPT|SHADER|at: .*gd:"

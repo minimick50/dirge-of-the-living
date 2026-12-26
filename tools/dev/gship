@@ -1,0 +1,23 @@
+#!/bin/bash
+# build Windows with the trimmed engine, repack losslessly, smoke-test the packaged data, zip
+cd ${DIRGE:-$HOME/necromancer}/game; B=../build; rm -rf $B/windows $B/linux $B/*.zip; mkdir -p $B/windows/licenses $B/linux; cp ../README.md $B/windows/README.txt; cp ../CHANGELOG.md $B/windows/CHANGELOG.txt; cp ../licenses/*.txt $B/windows/licenses/
+timeout 100 godot --headless --import --path . 2>&1 | grep -E "^ERROR|SCRIPT"
+/opt/gdbuild/venv/bin/python ../tools/repack.py ".godot/imported/*.scn" "assets/chars/*.res"
+/opt/gdbuild/venv/bin/python ../tools/repack.py textures .godot/imported assets/tex
+timeout 170 xvfb-run -a -s "-screen 0 640x480x24" godot --path . --rendering-driver vulkan --audio-driver Dummy --export-release "Windows" $B/windows/BringOutTheDead.exe 2>&1 | grep -E "^ERROR|SCRIPT"
+rm -f assets/tex/*.bc7
+cp ${WT:-/opt/gdbuild/godot-4.8-stable/bin/godot.windows.template_release.x86_64.exe} $B/windows/BringOutTheDead.exe  # the trimmed engine, see tools/engine
+L=${LT:-/opt/gdbuild/godot-4.8-stable/bin/godot.linuxbsd.template_release.x86_64}; cp $L $B/linux/dirge; python3 ../tools/split.py $B/windows/BringOutTheDead.pck $B/windows/BringOutTheDead2.pck; cp $B/windows/BringOutTheDead.pck $B/linux/dirge.pck; cp $B/windows/BringOutTheDead2.pck $B/linux/
+(cd $B/linux && timeout 40 ./dirge --headless --fixed-fps 30 -- smoke=1 2>&1 | grep -E "SMOKE|SCRIPT|ERROR: (Fail|Cannot|Can)")
+python3 - <<'P'
+import zipfile, os
+def z(out, items):
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as f:
+        for root, base, skip in items:
+            for d, ds, fs in os.walk(root):
+                ds[:] = [x for x in ds if x not in skip]
+                for n in fs: p = os.path.join(d, n); f.write(p, os.path.normpath(os.path.join(base, os.path.relpath(p, root))))
+    print(out, round(os.path.getsize(out) / 1e6, 1), "MB", "intact" if zipfile.ZipFile(out).testzip() is None else "DAMAGED")
+os.chdir("../build"); z("BringOutTheDead-Windows.zip", [("windows", "BringOutTheDead", ())])
+P
+ls -la $B/windows | awk '{print $5,$9}' | tail -n +4
